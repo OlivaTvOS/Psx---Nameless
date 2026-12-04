@@ -27,7 +27,3 @@ Projeto de jogo atualmente desenvolvido em **C#** na engine **Godot**. Voltado p
 #### 🐛 Corrigido
 - Bug de colisão ao trocar de cena.
 - Sistema de movimentação que não acompanhava a rotação da câmera do jogador.
-
-# Demonstrações
-
-![Movimentação, Câmera e Cenas](./demonstracoes/primeiro-teste.gif)
